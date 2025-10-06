@@ -1,6 +1,6 @@
 {
-  "name": "GeoFood Order & Delivery near you",
-  "short_name": "GeoFood App",
+  "name": "Carteen ADDA",
+  "short_name": "Carteen ADDA",
   "icons": [
     {
       "src": "/icon-192.png",
@@ -20,7 +20,7 @@
     }
   ],
   "background_color": "#2e7d32",
-  "description": "Easy food Order & Delivery near you!",
+  "description": "Easy order by your collage carteen",
   "display": "fullscreen",
   "start_url": "/",
   "theme_color": "#000",
